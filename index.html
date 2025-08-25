@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <code id="s1">
+        loadstring(game:HttpGet("https://pastebin.com/raw/z0NzdtZC"))()
+    </code>
+    <button onclick="copyscript('s1')">Copy script</button>
+    <br>
+    <code id="s2">
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/VapeVoidware/VW-Add/main/inkgame.lua", true))()
+    </code>
+    <button onclick="copyscript('s2')">Copy script</button>
+    <script>
+        function copyscript(x){
+            navigator.clipboard.writeText(document.getElementById(x).innerHTML);
+        }
+    </script>
+</body>
+</html>
